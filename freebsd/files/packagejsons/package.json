@@ -64,6 +64,6 @@
     "copyfiles": "^2.4.1",
     "electron-builder": "24.4.0",
     "typescript": "^5.2.2",
-    "electron": "44.3.0"
+    "electron": "44.11.3"
   }
 }
