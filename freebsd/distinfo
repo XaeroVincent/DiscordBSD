@@ -1,5 +1,5 @@
-TIMESTAMP = 1796025692
-SHA256 (discordbsd--node-modules.tar.gz) = d73f6e64d2c2923afb6507c563f08195e052901a04e831a396f9445a116ba064
-SIZE (discordbsd--node-modules.tar.gz) = 94303041
-SHA256 (XaeroVincent-DiscordBSD--main_GH0.tar.gz) = 95eb12cf244b1aa58dc26e7c8ae91823683162725867fb7dc8a183fbe258b69e
-SIZE (XaeroVincent-DiscordBSD--main_GH0.tar.gz) = 763711
+TIMESTAMP = 1797191770
+SHA256 (discordbsd--node-modules.tar.gz) = 43e7fb3eb1aff8ff62230f3bf751f26f30701c6c38399e4d9f481a4ca3feef9e
+SIZE (discordbsd--node-modules.tar.gz) = 97535044
+SHA256 (XaeroVincent-DiscordBSD--main_GH0.tar.gz) = 4121c1925846028c2a9edcd68cd8a21307b905f9be2962108747b537eababe5b
+SIZE (XaeroVincent-DiscordBSD--main_GH0.tar.gz) = 672468

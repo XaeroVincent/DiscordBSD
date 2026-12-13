@@ -7,7 +7,7 @@ COMMENT=	An attempt at a native discord client for FreeBSD
 LICENSE=	BSD3CLAUSE
 LICENSE_FILE=	${WRKSRC}/LICENSE
 
-USES=		electron:44 nodejs:24,build npm:npm
+USES=		electron:45 nodejs:24,build npm:npm
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	XaeroVincent
@@ -22,6 +22,8 @@ pre-build:
 	cd ${WRKSRC} && ${SETENV} ${MAKE_ENV} npm run build
 	${CP} ${WRKDIR}/${ELECTRON_DOWNLOAD_CACHE_DIR}/electron-v${UPSTREAM_ELECTRON_VER}-linux-${ELECTRON_ARCH}.zip \
 		${WRKSRC}
+	find ${WRKSRC}/node_modules -path '*@electron-internal/extract-zip/index.js' \
+		-exec ${CP} ${FILESDIR}/extract-zip-shim.js {} \;
 do-install:
 	${INSTALL_SCRIPT} ${WRKDIR}/${PORTNAME} ${STAGEDIR}${PREFIX}/bin
 

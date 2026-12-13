@@ -1,17 +1,19 @@
 {
   "compilerOptions": {
-    "target": "es5",
+    "target": "es2022",
     "outDir": "./build/",
-    "module": "commonjs",
-    "moduleResolution": "node",
+    "rootDir": "./src",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
     "esModuleInterop": true,
     "sourceMap": true,
     "emitDecoratorMetadata": true,
     "experimentalDecorators": true,
     "removeComments": false,
+    "strict": false,
     "noImplicitAny": false,
-    "suppressImplicitAnyIndexErrors": false,
-    "strictPropertyInitialization": false
+    "strictPropertyInitialization": false,
+    "skipLibCheck": true
   },
   "include": ["./src/**/*.ts"],
   "exclude": ["node_modules", "./src/titlebar"]

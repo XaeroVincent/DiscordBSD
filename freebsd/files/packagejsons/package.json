@@ -56,14 +56,14 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@electron-forge/cli": "^7.2.0",
-    "@electron-forge/maker-deb": "^7.2.0",
-    "@electron-forge/maker-squirrel": "^7.2.0",
-    "@electron-forge/maker-zip": "^7.2.0",
-    "@types/node": "^20.9.2",
+    "@electron-forge/cli": "^7.11.2",
+    "@electron-forge/maker-deb": "^7.11.2",
+    "@electron-forge/maker-squirrel": "^7.11.2",
+    "@electron-forge/maker-zip": "^7.11.2",
+    "@types/node": "^26.6.12",
     "copyfiles": "^2.4.1",
-    "electron-builder": "24.4.0",
-    "typescript": "^5.2.2",
-    "electron": "44.11.3"
+    "electron-builder": "24.13.3",
+    "typescript": "^5.9.3",
+    "electron": "45.7.0"
   }
 }
